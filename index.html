@@ -59,7 +59,8 @@
 </main>
 <script>
   // Midnight in New York on December 10; change this to your departure time if known.
-  const flightTime = new Date('2026-12-10T00:00:00-05:00').getTime();
+const flightTime = new Date('2026-12-10T15:00:00-05:00').getTime();
+  
   const fields = ['days', 'hours', 'minutes', 'seconds'].map(id => document.getElementById(id));
   const headline = document.getElementById('headline');
   const message = document.getElementById('message');
